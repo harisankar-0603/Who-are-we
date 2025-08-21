@@ -1,0 +1,1281 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <title>Who We Are</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="icon" href="https://sns-who-are-we.s3.ap-southeast-2.amazonaws.com/assets/favicon.ico" />
+  <style>
+    @import url("https://fonts.googleapis.com/css?family=Roboto:400,500,700");
+
+    body {
+      background-color: #f9fafb;
+      margin: 0;
+      padding: 0;
+      font-family: Roboto, Helvetica, Arial, sans-serif;
+    }
+
+    .btn-yellow {
+      background-color: #ffcc00;
+      color: black;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: background-color 0.2s;
+    }
+
+    .btn-yellow:hover {
+      background-color: rgba(255, 204, 0, 0.9);
+    }
+
+    .card {
+      border-radius: 12px;
+      border: 1px solid #e5e7eb;
+      background-color: white;
+      color: black;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+      overflow: hidden;
+    }
+
+    .tab-button {
+      display: flex;
+      flex-direction: row;
+      padding: 0 16px;
+      background-color: white;
+      border: 1px solid #fcd34d;
+      cursor: pointer;
+      transition: all 0.2s;
+      border-radius: 4px;
+    }
+
+    .tab-button:hover {
+      background-color: #fcd34d;
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    }
+
+    .tab-button.active {
+      background-color: #fcd34d;
+      box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
+      border-radius: 12px;
+    }
+
+    .hidden {
+      display: none;
+    }
+
+    /* Responsive adjustments */
+    @media (max-width: 768px) {
+      .hero-title {
+        font-size: 48px !important;
+      }
+
+      .hero-text {
+        font-size: 18px !important;
+      }
+
+      .header-nav {
+        display: none;
+      }
+
+      .header-padding {
+        padding: 0 20px !important;
+      }
+
+      .team-tabs-padding {
+        padding: 0 20px !important;
+      }
+
+      .members-grid {
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)) !important;
+        padding: 32px 16px !important;
+        gap: 32px !important;
+      }
+
+      .footer-padding {
+        padding: 32px 16px !important;
+      }
+
+      .founders-overlay-names {
+        flex-direction: column !important;
+        align-items: center !important;
+        text-align: center !important;
+        gap: 16px !important;
+      }
+
+      .logo-margin {
+        margin-right: 0 !important;
+      }
+    }
+
+    /* Leadership Team Layout */
+    .stream-title {
+      background: #FFCC00;
+      padding: 8px 16px;
+      margin: 16px 0;
+      font-weight: 600;
+      border-radius: 4px;
+    }
+
+    .member-card {
+      text-align: center;
+      margin-bottom: 16px;
+    }
+
+    .member-card img {
+      width: 120px;
+      height: 120px;
+      border-radius: 8px;
+      object-fit: cover;
+    }
+
+    .pagination {
+      display: flex;
+      justify-content: center;
+      gap: 8px;
+      margin-top: 24px;
+    }
+
+    .pagination button {
+      background: #f0f0f0;
+      border: none;
+      border-radius: 4px;
+      padding: 8px 16px;
+      cursor: pointer;
+    }
+
+    .pagination button.active {
+      background: #FFCC00;
+    }
+  </style>
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+  <!-- Header, Hero, and other sections remain unchanged -->
+  <!DOCTYPE html>
+  <html lang="en">
+
+  <head>
+    <meta charset="utf-8" />
+    <title>Who We Are</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" href="https://sns-who-are-we.s3.ap-southeast-2.amazonaws.com/assets/favicon.ico" />
+    <style>
+      @import url("https://fonts.googleapis.com/css?family=Roboto:400,500,700");
+
+      body {
+        background-color: #f9fafb;
+        margin: 0;
+        padding: 0;
+        font-family: Roboto, Helvetica, Arial, sans-serif;
+      }
+
+      .btn-yellow {
+        background-color: #ffcc00;
+        color: black;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        transition: background-color 0.2s;
+      }
+
+      .btn-yellow:hover {
+        background-color: rgba(255, 204, 0, 0.9);
+      }
+
+      .card {
+        border-radius: 12px;
+        border: 1px solid #e5e7eb;
+        background-color: white;
+        color: black;
+        box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+        overflow: hidden;
+      }
+
+      .tab-button {
+        display: flex;
+        flex-direction: row;
+        padding: 0 16px;
+        background-color: white;
+        border: 1px solid #fcd34d;
+        cursor: pointer;
+        transition: all 0.2s;
+        border-radius: 4px;
+      }
+
+      .tab-button:hover {
+        background-color: #fcd34d;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+      }
+
+      .tab-button.active {
+        background-color: #fcd34d;
+        box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
+        border-radius: 12px;
+      }
+
+      .hidden {
+        display: none;
+      }
+
+      /* Responsive adjustments */
+      @media (max-width: 768px) {
+        .hero-title {
+          font-size: 48px !important;
+        }
+
+        .hero-text {
+          font-size: 18px !important;
+        }
+
+        .header-nav {
+          display: none;
+        }
+
+        .header-padding {
+          padding: 0 20px !important;
+        }
+
+        .team-tabs-padding {
+          padding: 0 20px !important;
+        }
+
+        .members-grid {
+          grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)) !important;
+          padding: 32px 16px !important;
+          gap: 32px !important;
+        }
+
+        .footer-padding {
+          padding: 32px 16px !important;
+        }
+
+        .founders-overlay-names {
+          flex-direction: column !important;
+          align-items: center !important;
+          text-align: center !important;
+          gap: 16px !important;
+        }
+
+        .logo-margin {
+          margin-right: 0 !important;
+        }
+      }
+    </style> <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+  </head>
+
+  <body>
+    <header
+      style="        width: 100%;        height: 72px;        background-color: white;        position: relative;        box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);      ">
+      <div class="header-padding"
+        style="          display: flex;          align-items: center;          justify-content: space-between;          height: 100%;          padding: 0 40px;        ">
+        <!-- Navigation Menu -->
+        <nav class="header-nav">
+          <ul
+            style="              display: flex;              align-items: center;              gap: 32px;              list-style: none;              margin: 0;              padding: 0;            ">
+            <li> <a href="#"
+                style="                  font-family: 'Givonic-Bold', Helvetica;                  font-weight: bold;                  color: black;                  font-size: 16px;                  line-height: 24px;                  white-space: nowrap;                  text-decoration: none;                  transition: opacity 0.2s;                ">
+                About Us </a> </li>
+            <li> <a href="#"
+                style="                  font-family: 'Givonic-Bold', Helvetica;                  font-weight: bold;                  color: black;                  font-size: 16px;                  line-height: 24px;                  white-space: nowrap;                  text-decoration: none;                  transition: opacity 0.2s;                ">
+                Our Programs </a> </li>
+            <li style="position: relative"> <button
+                style="                  display: flex;                  align-items: center;                  gap: 4px;                  font-family: 'Givonic-Bold', Helvetica;                  font-weight: bold;                  color: black;                  font-size: 16px;                  line-height: 24px;                  white-space: nowrap;                  background: none;                  border: none;                  cursor: pointer;                  transition: opacity 0.2s;                ">
+                Admissions Info <i data-lucide="chevron-down" style="width: 16px; height: 16px"></i> </button> </li>
+          </ul>
+        </nav> <!-- Logo Center -->
+        <div class="logo-margin" style="display: flex; align-items: center; margin-right: 224px"> <img
+            style="height: 72px; object-fit: cover" alt="Sns group logo"
+            src="https://sns-who-are-we.s3.ap-southeast-2.amazonaws.com/assets/SNS-DT+Logo.png" /> </div>
+        <!-- CTA Button --> <button
+          style="            width: 99px;            height: 28px;            background-color: #ffcc00;            color: black;            border-radius: 5px;            font-family: 'Givonic-Bold', Helvetica;            font-weight: bold;            font-size: 14px;            line-height: 20px;            border: none;            cursor: pointer;          ">
+          Join </button>
+      </div>
+    </header> <!-- Hero / Leadership Section -->
+    <section
+      style="        position: relative;        width: 100%;        display: flex;        flex-direction: column;        align-items: center;        justify-content: flex-start;        background-color: black;      ">
+      <img src="https://sns-who-are-we.s3.ap-southeast-2.amazonaws.com/assets/Grid.svg" alt="Grid background"
+        style="          position: absolute;          top: 0;          left: 0;          width: 100%;          height: 100%;          object-fit: cover;          opacity: 0.35;        " />
+      <div
+        style="          width: 100%;          max-width: 1152px;          margin: 0 auto;          position: relative;        ">
+        <!-- Heading and description -->
+        <header class="hero-title"
+          style="            padding-top: 64px;            width: 100%;            font-family: 'Givonic-Bold', Helvetica;            font-weight: bold;            color: white;            font-size: 64px;            text-align: center;            letter-spacing: -0.025em;            line-height: 1.1;          ">
+          Meet Our Visionary Founders </header>
+        <p class="hero-text"
+          style="            margin-top: 16px;            width: 100%;            font-family: 'Givonic-Regular', Helvetica;            font-weight: normal;            color: white;            font-size: 24px;            text-align: center;            letter-spacing: -0.025em;            line-height: 1.5;            padding: 0 16px;          ">
+          Our founders are passionate leaders dedicated to transforming education. With diverse backgrounds and
+          expertise,
+          they inspire innovation and excellence in every aspect of our institution. </p>
+        <!-- Founders image with overlayed names/titles at bottom -->
+        <div
+          style="            position: relative;            width: 100%;            margin-top: 40px;            margin-bottom: 8px;          ">
+          <img src="https://sns-who-are-we.s3.ap-southeast-2.amazonaws.com/assets/Founders.png" alt="Founders"
+            style="              width: 100%;              height: 600px;              object-fit: cover;              border-radius: 8px;            " />
+          <!-- Black gradient overlay -->
+          <div
+            style="              position: absolute;              left: 0;              bottom: 0;              width: 100%;              height: 176px;              border-radius: 0 0 8px 8px;              background: linear-gradient(                180deg,                rgba(0, 0, 0, 0) 0%,                rgba(0, 0, 0, 0.85) 100%              );            ">
+          </div>
+          <div class="founders-overlay-names"
+            style="              position: absolute;              left: 0;              bottom: 0;              width: 100%;              display: flex;              flex-direction: row;              justify-content: space-between;              padding: 0 48px 32px;              z-index: 10;            ">
+            <div
+              style="                display: flex;                flex-direction: column;                align-items: flex-start;              ">
+              <span
+                style="                  font-family: 'Givonic-Bold', Helvetica;                  font-weight: bold;                  color: white;                  font-size: 18px;                  line-height: 1.2;                ">
+                NALIN SNS </span> <span
+                style="                  font-family: 'Givonic-Regular', Helvetica;                  font-weight: normal;                  color: white;                  font-size: 16px;                  line-height: 1.2;                ">
+                Technical Director </span>
+            </div>
+            <div
+              style="                display: flex;                flex-direction: column;                align-items: center;                text-align: center;              ">
+              <span
+                style="                  font-family: 'Givonic-Bold', Helvetica;                  font-weight: bold;                  color: white;                  font-size: 18px;                  line-height: 1.2;                ">
+                DEIVA THIRU DR. S. N. SUBBRAMANIAN </span> <span
+                style="                  font-family: 'Givonic-Regular', Helvetica;                  font-weight: normal;                  color: white;                  font-size: 16px;                  line-height: 1.2;                ">
+                Founder Chairman, SNS Group </span>
+            </div>
+            <div
+              style="                display: flex;                flex-direction: column;                align-items: flex-end;              ">
+              <span
+                style="                  font-family: 'Givonic-Bold', Helvetica;                  font-weight: bold;                  color: white;                  font-size: 18px;                  line-height: 1.2;                ">
+                DR. S RAJALAKSHMI </span> <span
+                style="                  font-family: 'Givonic-Regular', Helvetica;                  font-weight: normal;                  color: white;                  font-size: 16px;                  line-height: 1.2;                ">
+                Chairman / Correspondent </span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section style="position: relative; padding: 20px">
+      <!-- Heading -->
+      <div style="display: flex; flex-direction: column; align-items: center; gap: 8px;">
+        <h2
+          style="font-weight: bold; color: black; font-size: 64px; text-align: center; letter-spacing: -3.2px; line-height: 76.8px; margin: 0;">
+          Our Team
+        </h2>
+        <p
+          style="font-weight: normal; color: black; font-size: 18px; text-align: center; letter-spacing: -0.9px; line-height: 27px; margin: 0;">
+          Meet the dedicated individuals guiding our vision.
+        </p>
+      </div>
+      <!-- Team Tabs -->
+      <div id="teamTabs" class="team-tabs-padding"
+        style="display: flex; gap: 24px; padding: 0 80px; padding-top: 40px; padding-bottom: 16px;"></div>
+      <div class="team-tabs-padding" style="padding: 0 80px; margin-top: 24px; padding-bottom: 20px">
+        <p id="teamTitle" style="font-size: 24px; font-weight: 600; margin: 0; color: black">
+          Select a team
+        </p>
+      </div>
+      <hr style="width: 90%; margin: 0 auto; border: 1px solid #1f2937" />
+      <!-- Leadership Subtabs -->
+      <div id="leadershipTabs" class="team-tabs-padding"
+        style="display: none; gap: 24px; padding: 0 80px; padding-top: 40px; padding-bottom: 16px;"></div>
+      <!-- Members Grid -->
+      <div id="membersGrid" class="members-grid" style="
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 48px;
+    width: 100%;
+    max-width: 100%;
+    padding: 32px;
+    box-sizing: border-box;
+    margin: 0 auto;
+"></div>
+    </section>
+    <!-- Footer Section -->
+    <footer class="footer-padding"
+      style="        display: flex;        flex-direction: column;        align-items: center;        gap: 80px;        padding: 64px;        background-color: white;        margin-top: 40px;      ">
+      <div style="display: flex; align-items: flex-start; gap: 64px"> <!-- Left Column -->
+        <div
+          style="            display: flex;            flex-direction: column;            width: 864px;            align-items: flex-start;            gap: 32px;          ">
+          <div style="width: 84px; height: 36px"> <img style="width: 100px; height: 36px; margin-left: 7px"
+              alt="Logo wide" src="https://sns-who-are-we.s3.ap-southeast-2.amazonaws.com/assets/SNS-DT+Logo.png" />
+          </div>
+          <div
+            style="              display: flex;              flex-direction: column;              align-items: flex-start;              gap: 24px;              width: 100%;            ">
+            <div
+              style="                display: flex;                flex-direction: column;                align-items: flex-start;                gap: 4px;                width: 100%;              ">
+              <div style="font-weight: 600; color: black; font-size: 14px"> Address: </div>
+              <div style="font-size: 14px; color: black"> SNS Kalvi Nagar, Sathy Main Road (NH-209),
+                Vazhiyampalayam,<br /> Saravanampatti(Post),<br /> Coimbatore - 641 035, Tamil Nadu. </div>
+            </div>
+            <div
+              style="                display: flex;                flex-direction: column;                align-items: flex-start;                gap: 4px;                width: 100%;              ">
+              <div style="font-weight: 600; color: black; font-size: 14px"> Contact: </div>
+              <div
+                style="                  display: flex;                  flex-direction: column;                  align-items: flex-start;                  width: 100%;                ">
+                <a href="tel:+919566423456"
+                  style="                    font-size: 14px;                    color: black;                    text-decoration: none;                    transition: opacity 0.2s;                  ">+91
+                  95664 23456</a> <a href="mailto:director.iipc.sns@gmail.com"
+                  style="                    font-size: 14px;                    color: black;                    text-decoration: none;                    transition: opacity 0.2s;                  ">director.iipc.sns@gmail.com</a>
+              </div>
+            </div>
+          </div> <!-- Social Icons -->
+          <div style="display: inline-flex; align-items: flex-start; gap: 12px"> <button
+              style="                width: 24px;                height: 24px;                color: black;                background: none;                border: none;                cursor: pointer;                transition: opacity 0.2s;              "
+              aria-label="Facebook"> <i data-lucide="facebook" style="width: 24px; height: 24px"></i> </button> <button
+              style="                width: 24px;                height: 24px;                color: black;                background: none;                border: none;                cursor: pointer;                transition: opacity 0.2s;              "
+              aria-label="Instagram"> <i data-lucide="instagram" style="width: 24px; height: 24px"></i> </button>
+            <button
+              style="                width: 24px;                height: 24px;                color: black;                background: none;                border: none;                cursor: pointer;                transition: opacity 0.2s;              "
+              aria-label="Twitter"> <i data-lucide="twitter" style="width: 24px; height: 24px"></i> </button> <button
+              style="                width: 24px;                height: 24px;                color: black;                background: none;                border: none;                cursor: pointer;                transition: opacity 0.2s;              "
+              aria-label="LinkedIn"> <i data-lucide="linkedin" style="width: 24px; height: 24px"></i> </button> <button
+              style="                width: 24px;                height: 24px;                color: black;                background: none;                border: none;                cursor: pointer;                transition: opacity 0.2s;              "
+              aria-label="YouTube"> <i data-lucide="youtube" style="width: 24px; height: 24px"></i> </button>
+          </div>
+        </div> <!-- Right Column -->
+        <div style="display: flex; align-items: flex-start; gap: 24px; flex: 1">
+          <div
+            style="              display: flex;              flex-direction: column;              align-items: flex-start;              flex: 1;            ">
+            <div
+              style="                display: flex;                align-items: flex-start;                padding: 8px 0;                width: 100%;              ">
+              <button
+                style="                  flex: 1;                  text-align: left;                  font-weight: 600;                  font-size: 14px;                  color: black;                  background: none;                  border: none;                  cursor: pointer;                  transition: opacity 0.2s;                ">
+                Link One </button>
+            </div>
+            <div
+              style="                display: flex;                align-items: flex-start;                padding: 8px 0;                width: 100%;              ">
+              <button
+                style="                  flex: 1;                  text-align: left;                  font-weight: 600;                  font-size: 14px;                  color: black;                  background: none;                  border: none;                  cursor: pointer;                  transition: opacity 0.2s;                ">
+                Link Two </button>
+            </div>
+            <div
+              style="                display: flex;                align-items: flex-start;                padding: 8px 0;                width: 100%;              ">
+              <button
+                style="                  flex: 1;                  text-align: left;                  font-weight: 600;                  font-size: 14px;                  color: black;                  background: none;                  border: none;                  cursor: pointer;                  transition: opacity 0.2s;                ">
+                Link Three </button>
+            </div>
+            <div
+              style="                display: flex;                align-items: flex-start;                padding: 8px 0;                width: 100%;              ">
+              <button
+                style="                  flex: 1;                  text-align: left;                  font-weight: 600;                  font-size: 14px;                  color: black;                  background: none;                  border: none;                  cursor: pointer;                  transition: opacity 0.2s;                ">
+                Link Four </button>
+            </div>
+            <div
+              style="                display: flex;                align-items: flex-start;                padding: 8px 0;                width: 100%;              ">
+              <button
+                style="                  flex: 1;                  text-align: left;                  font-weight: 600;                  font-size: 14px;                  color: black;                  background: none;                  border: none;                  cursor: pointer;                  transition: opacity 0.2s;                ">
+                Link Five </button>
+            </div>
+          </div>
+          <div
+            style="              display: flex;              flex-direction: column;              align-items: flex-start;              flex: 1;            ">
+            <div
+              style="                display: flex;                align-items: flex-start;                padding: 8px 0;                width: 100%;              ">
+              <button
+                style="                  flex: 1;                  text-align: left;                  font-weight: 600;                  font-size: 14px;                  color: black;                  background: none;                  border: none;                  cursor: pointer;                  transition: opacity 0.2s;                ">
+                Link Six </button>
+            </div>
+            <div
+              style="                display: flex;                align-items: flex-start;                padding: 8px 0;                width: 100%;              ">
+              <button
+                style="                  flex: 1;                  text-align: left;                  font-weight: 600;                  font-size: 14px;                  color: black;                  background: none;                  border: none;                  cursor: pointer;                  transition: opacity 0.2s;                ">
+                Link Seven </button>
+            </div>
+            <div
+              style="                display: flex;                align-items: flex-start;                padding: 8px 0;                width: 100%;              ">
+              <button
+                style="                  flex: 1;                  text-align: left;                  font-weight: 600;                  font-size: 14px;                  color: black;                  background: none;                  border: none;                  cursor: pointer;                  transition: opacity 0.2s;                ">
+                Link Eight </button>
+            </div>
+            <div
+              style="                display: flex;                align-items: flex-start;                padding: 8px 0;                width: 100%;              ">
+              <button
+                style="                  flex: 1;                  text-align: left;                  font-weight: 600;                  font-size: 14px;                  color: black;                  background: none;                  border: none;                  cursor: pointer;                  transition: opacity 0.2s;                ">
+                Link Nine </button>
+            </div>
+            <div
+              style="                display: flex;                align-items: flex-start;                padding: 8px 0;                width: 100%;              ">
+              <button
+                style="                  flex: 1;                  text-align: left;                  font-weight: 600;                  font-size: 14px;                  color: black;                  background: none;                  border: none;                  cursor: pointer;                  transition: opacity 0.2s;                ">
+                Link Ten </button>
+            </div>
+          </div>
+        </div>
+      </div> <!-- Footer Bottom -->
+      <div
+        style="          display: flex;          flex-direction: column;          align-items: flex-start;          gap: 32px;          width: 100%;        ">
+        <hr style="width: 100%; border: 1px solid #d1d5db" />
+        <div
+          style="            display: flex;            align-items: flex-start;            justify-content: space-between;            width: 100%;          ">
+          <div style="font-size: 14px; color: black; white-space: nowrap"> © 2024 SNS Institutions. All rights reserved.
+          </div>
+          <div style="display: inline-flex; align-items: flex-start; gap: 24px"> <button
+              style="                font-size: 14px;                color: black;                text-decoration: underline;                white-space: nowrap;                background: none;                border: none;                cursor: pointer;                transition: opacity 0.2s;              ">
+              Privacy Policy </button> <button
+              style="                font-size: 14px;                color: black;                text-decoration: underline;                white-space: nowrap;                background: none;                border: none;                cursor: pointer;                transition: opacity 0.2s;              ">
+              Terms of Service </button> <button
+              style="                font-size: 14px;                color: black;                text-decoration: underline;                white-space: nowrap;                background: none;                border: none;                cursor: pointer;                transition: opacity 0.2s;              ">
+              Cookies Settings </button> </div>
+        </div>
+      </div>
+    </footer>
+    <script>
+      const advisoryMembers = [
+        { image: "https://sns-who-are-we.s3.ap-southeast-2.amazonaws.com/assets/person.png", name: "PERSON NAME 1", designation: "Advisory Role" },
+        { image: "https://sns-who-are-we.s3.ap-southeast-2.amazonaws.com/assets/person2.png", name: "PERSON NAME 2", designation: "Advisory Role" },
+        { image: "https://sns-who-are-we.s3.ap-southeast-2.amazonaws.com/assets/person.png", name: "PERSON NAME 3", designation: "Advisory Role" },
+        { image: "https://sns-who-are-we.s3.ap-southeast-2.amazonaws.com/assets/person2.png", name: "PERSON NAME 4", designation: "Advisory Role" },
+        { image: "https://sns-who-are-we.s3.ap-southeast-2.amazonaws.com/assets/person.png", name: "PERSON NAME 5", designation: "Advisory Role" },
+      ];
+      const leadershipData = {
+        currentPage: 1,
+        mainLeadership: [
+          { image: "https://sns-who-are-we.s3.ap-southeast-2.amazonaws.com/assets/person2.png", name: "Dr. PERSON NAME 1", designation: "Leadership Role" },
+          { image: "https://sns-who-are-we.s3.ap-southeast-2.amazonaws.com/assets/person.png", name: "Dr. PERSON NAME 2", designation: "Leadership Role" },
+          { image: "https://sns-who-are-we.s3.ap-southeast-2.amazonaws.com/assets/person2.png", name: "Dr. PERSON NAME 3", designation: "Leadership Role" },
+          { image: "https://sns-who-are-we.s3.ap-southeast-2.amazonaws.com/assets/person.png", name: "Dr. PERSON NAME 4", designation: "Leadership Role" },
+          { image: "https://sns-who-are-we.s3.ap-southeast-2.amazonaws.com/assets/person2.png", name: "Dr. PERSON NAME 5", designation: "Leadership Role" },
+          { image: "https://sns-who-are-we.s3.ap-southeast-2.amazonaws.com/assets/person.png", name: "Dr. PERSON NAME 6", designation: "Leadership Role" },
+          { image: "https://sns-who-are-we.s3.ap-southeast-2.amazonaws.com/assets/person2.png", name: "Dr. PERSON NAME 7", designation: "Leadership Role" },
+        ],
+        yearStreams: {
+          1: [ // I Year
+            {
+              title: "CS Stream",
+              clusterHead: { image: "https://sns-who-are-we.s3.ap-southeast-2.amazonaws.com/assets/person.png", name: "I Year CS Cluster Head", designation: "Cluster Head" },
+              hods: [
+                { image: "https://sns-who-are-we.s3.ap-southeast-2.amazonaws.com/assets/person2.png", name: "I Year CS HoD 1", designation: "Proposed HoD" },
+                { image: "https://sns-who-are-we.s3.ap-southeast-2.amazonaws.com/assets/person.png", name: "I Year CS HoD 2", designation: "Proposed HoD" },
+                { image: "https://sns-who-are-we.s3.ap-southeast-2.amazonaws.com/assets/person2.png", name: "I Year CS HoD 3", designation: "Proposed HoD" },
+                { image: "https://sns-who-are-we.s3.ap-southeast-2.amazonaws.com/assets/person.png", name: "I Year CS HoD 4", designation: "Proposed HoD" },
+                { image: "https://sns-who-are-we.s3.ap-southeast-2.amazonaws.com/assets/person.png", name: "I Year CS HoD 4", designation: "Proposed HoD" }
+              ]
+            },
+            {
+              title: "Non CS Stream",
+              clusterHead: { image: "https://sns-who-are-we.s3.ap-southeast-2.amazonaws.com/assets/person2.png", name: "I Year Non-CS Cluster Head", designation: "Cluster Head" },
+              hods: [
+                { image: "https://sns-who-are-we.s3.ap-southeast-2.amazonaws.com/assets/person.png", name: "I Year Non-CS HoD 1", designation: "Proposed HoD" },
+                { image: "https://sns-who-are-we.s3.ap-southeast-2.amazonaws.com/assets/person2.png", name: "I Year Non-CS HoD 2", designation: "Proposed HoD" },
+                { image: "https://sns-who-are-we.s3.ap-southeast-2.amazonaws.com/assets/person.png", name: "I Year Non-CS HoD 3", designation: "Proposed HoD" },
+                { image: "https://sns-who-are-we.s3.ap-southeast-2.amazonaws.com/assets/person2.png", name: "I Year Non-CS HoD 4", designation: "Proposed HoD" },
+                { image: "https://sns-who-are-we.s3.ap-southeast-2.amazonaws.com/assets/person.png", name: "I Year CS HoD 4", designation: "Proposed HoD" }
+              ]
+            }
+          ],
+          2: [ // II Year
+            {
+              title: "CS Stream",
+              clusterHead: { image: "https://sns-who-are-we.s3.ap-southeast-2.amazonaws.com/assets/person.png", name: "II Year CS Cluster Head", designation: "Cluster Head" },
+              hods: [
+                { image: "https://sns-who-are-we.s3.ap-southeast-2.amazonaws.com/assets/person2.png", name: "II Year CS HoD 1", designation: "Proposed HoD" },
+                { image: "https://sns-who-are-we.s3.ap-southeast-2.amazonaws.com/assets/person.png", name: "II Year CS HoD 2", designation: "Proposed HoD" },
+                { image: "https://sns-who-are-we.s3.ap-southeast-2.amazonaws.com/assets/person2.png", name: "II Year CS HoD 3", designation: "Proposed HoD" },
+                { image: "https://sns-who-are-we.s3.ap-southeast-2.amazonaws.com/assets/person.png", name: "II Year CS HoD 4", designation: "Proposed HoD" },
+                { image: "https://sns-who-are-we.s3.ap-southeast-2.amazonaws.com/assets/person.png", name: "I Year CS HoD 4", designation: "Proposed HoD" }
+              ]
+            },
+            {
+              title: "Non CS Stream",
+              clusterHead: { image: "https://sns-who-are-we.s3.ap-southeast-2.amazonaws.com/assets/person2.png", name: "II Year Non-CS Cluster Head", designation: "Cluster Head" },
+              hods: [
+                { image: "https://sns-who-are-we.s3.ap-southeast-2.amazonaws.com/assets/person.png", name: "II Year Non-CS HoD 1", designation: "Proposed HoD" },
+                { image: "https://sns-who-are-we.s3.ap-southeast-2.amazonaws.com/assets/person2.png", name: "II Year Non-CS HoD 2", designation: "Proposed HoD" },
+                { image: "https://sns-who-are-we.s3.ap-southeast-2.amazonaws.com/assets/person.png", name: "II Year Non-CS HoD 3", designation: "Proposed HoD" },
+                { image: "https://sns-who-are-we.s3.ap-southeast-2.amazonaws.com/assets/person2.png", name: "II Year Non-CS HoD 4", designation: "Proposed HoD" }
+              ]
+            }
+          ],
+          3: [ // III Year
+            {
+              title: "CS Stream",
+              clusterHead: { image: "https://sns-who-are-we.s3.ap-southeast-2.amazonaws.com/assets/person.png", name: "III Year CS Cluster Head", designation: "Cluster Head" },
+              hods: [
+                { image: "https://sns-who-are-we.s3.ap-southeast-2.amazonaws.com/assets/person2.png", name: "III Year CS HoD 1", designation: "Proposed HoD" },
+                { image: "https://sns-who-are-we.s3.ap-southeast-2.amazonaws.com/assets/person.png", name: "III Year CS HoD 2", designation: "Proposed HoD" },
+                { image: "https://sns-who-are-we.s3.ap-southeast-2.amazonaws.com/assets/person2.png", name: "III Year CS HoD 3", designation: "Proposed HoD" },
+                { image: "https://sns-who-are-we.s3.ap-southeast-2.amazonaws.com/assets/person.png", name: "III Year CS HoD 4", designation: "Proposed HoD" }
+              ]
+            },
+            {
+              title: "Non CS Stream",
+              clusterHead: { image: "https://sns-who-are-we.s3.ap-southeast-2.amazonaws.com/assets/person2.png", name: "III Year Non-CS Cluster Head", designation: "Cluster Head" },
+              hods: [
+                { image: "https://sns-who-are-we.s3.ap-southeast-2.amazonaws.com/assets/person.png", name: "III Year Non-CS HoD 1", designation: "Proposed HoD" },
+                { image: "https://sns-who-are-we.s3.ap-southeast-2.amazonaws.com/assets/person2.png", name: "III Year Non-CS HoD 2", designation: "Proposed HoD" },
+                { image: "https://sns-who-are-we.s3.ap-southeast-2.amazonaws.com/assets/person.png", name: "III Year Non-CS HoD 3", designation: "Proposed HoD" },
+                { image: "https://sns-who-are-we.s3.ap-southeast-2.amazonaws.com/assets/person2.png", name: "III Year Non-CS HoD 4", designation: "Proposed HoD" },
+              ]
+            }
+          ],
+          4: [ // IV Year
+            {
+              title: "CS Stream",
+              clusterHead: { image: "https://sns-who-are-we.s3.ap-southeast-2.amazonaws.com/assets/person.png", name: "IV Year CS Cluster Head", designation: "Cluster Head" },
+              hods: [
+                { image: "https://sns-who-are-we.s3.ap-southeast-2.amazonaws.com/assets/person2.png", name: "IV Year CS HoD 1", designation: "Proposed HoD" },
+                { image: "https://sns-who-are-we.s3.ap-southeast-2.amazonaws.com/assets/person.png", name: "IV Year CS HoD 2", designation: "Proposed HoD" },
+                { image: "https://sns-who-are-we.s3.ap-southeast-2.amazonaws.com/assets/person2.png", name: "IV Year CS HoD 3", designation: "Proposed HoD" },
+                { image: "https://sns-who-are-we.s3.ap-southeast-2.amazonaws.com/assets/person.png", name: "IV Year CS HoD 4", designation: "Proposed HoD" }
+              ]
+            },
+            {
+              title: "Non CS Stream",
+              clusterHead: { image: "https://sns-who-are-we.s3.ap-southeast-2.amazonaws.com/assets/person2.png", name: "IV Year Non-CS Cluster Head", designation: "Cluster Head" },
+              hods: [
+                { image: "https://sns-who-are-we.s3.ap-southeast-2.amazonaws.com/assets/person.png", name: "IV Year Non-CS HoD 1", designation: "Proposed HoD" },
+                { image: "https://sns-who-are-we.s3.ap-southeast-2.amazonaws.com/assets/person2.png", name: "IV Year Non-CS HoD 2", designation: "Proposed HoD" },
+                { image: "https://sns-who-are-we.s3.ap-southeast-2.amazonaws.com/assets/person.png", name: "IV Year Non-CS HoD 3", designation: "Proposed HoD" },
+                { image: "https://sns-who-are-we.s3.ap-southeast-2.amazonaws.com/assets/person2.png", name: "IV Year Non-CS HoD 4", designation: "Proposed HoD" }
+              ]
+            }
+          ]
+        }
+      };
+      const designThinkingMembers = [
+        { image: "https://sns-who-are-we.s3.ap-southeast-2.amazonaws.com/assets/person.png", name: "PERSON NAME 1", designation: "Design Role" },
+        { image: "https://sns-who-are-we.s3.ap-southeast-2.amazonaws.com/assets/person2.png", name: "PERSON NAME 2", designation: "Design Role" },
+        { image: "https://sns-who-are-we.s3.ap-southeast-2.amazonaws.com/assets/person.png", name: "PERSON NAME 3", designation: "Design Role" },
+        { image: "https://sns-who-are-we.s3.ap-southeast-2.amazonaws.com/assets/person2.png", name: "PERSON NAME 4", designation: "Design Role" },
+        { image: "https://sns-who-are-we.s3.ap-southeast-2.amazonaws.com/assets/person.png", name: "PERSON NAME 5", designation: "Design Role" },
+      ];
+      const courseFacilitatorsMembers = [
+        { image: "https://sns-who-are-we.s3.ap-southeast-2.amazonaws.com/assets/person.png", name: "PERSON NAME 1", designation: "Facilitator Role" },
+        { image: "https://sns-who-are-we.s3.ap-southeast-2.amazonaws.com/assets/person2.png", name: "PERSON NAME 2", designation: "Facilitator Role" },
+        { image: "https://sns-who-are-we.s3.ap-southeast-2.amazonaws.com/assets/person.png", name: "PERSON NAME 3", designation: "Facilitator Role" },
+        { image: "https://sns-who-are-we.s3.ap-southeast-2.amazonaws.com/assets/person2.png", name: "PERSON NAME 4", designation: "Facilitator Role" },
+        { image: "https://sns-who-are-we.s3.ap-southeast-2.amazonaws.com/assets/person.png", name: "PERSON NAME 5", designation: "Facilitator Role" },
+      ];
+      const notableAlumniMembers = [
+        { image: "https://sns-who-are-we.s3.ap-southeast-2.amazonaws.com/assets/person.png", name: "PERSON NAME 1", designation: "Alumni Role" },
+        { image: "https://sns-who-are-we.s3.ap-southeast-2.amazonaws.com/assets/person2.png", name: "PERSON NAME 2", designation: "Alumni Role" },
+        { image: "https://sns-who-are-we.s3.ap-southeast-2.amazonaws.com/assets/person.png", name: "PERSON NAME 3", designation: "Alumni Role" },
+        { image: "https://sns-who-are-we.s3.ap-southeast-2.amazonaws.com/assets/person2.png", name: "PERSON NAME 4", designation: "Alumni Role" },
+        { image: "https://sns-who-are-we.s3.ap-southeast-2.amazonaws.com/assets/person.png", name: "PERSON NAME 5", designation: "Alumni Role" },
+      ];
+      const externalPartners = [
+        { image: "https://sns-who-are-we.s3.ap-southeast-2.amazonaws.com/assets/companies/TCS.png", name: "TCS" },
+        { image: "https://sns-who-are-we.s3.ap-southeast-2.amazonaws.com/assets/companies/COGNIZANT.png", name: "COGNIZANT" },
+        { image: "https://sns-who-are-we.s3.ap-southeast-2.amazonaws.com/assets/companies/WIPRO.png", name: "WIPRO" },
+        { image: "https://sns-who-are-we.s3.ap-southeast-2.amazonaws.com/assets/companies/ACCENTURE.png", name: "ACCENTURE" },
+      ];
+      const externalPartnersClients = [
+        { image: "https://sns-who-are-we.s3.ap-southeast-2.amazonaws.com/assets/companies/TCS.png", name: "TCS" },
+        { image: "https://sns-who-are-we.s3.ap-southeast-2.amazonaws.com/assets/companies/ZOHO.png", name: "ZOHO" },
+        { image: "https://sns-who-are-we.s3.ap-southeast-2.amazonaws.com/assets/companies/ACCENTURE.png", name: "ACCENTURE" },
+      ];
+      const externalPartnersRecruiters = [
+        { image: "https://sns-who-are-we.s3.ap-southeast-2.amazonaws.com/assets/companies/TCS.png", name: "TCS" },
+        { image: "https://sns-who-are-we.s3.ap-southeast-2.amazonaws.com/assets/companies/COGNIZANT.png", name: "COGNIZANT" },
+        { image: "https://sns-who-are-we.s3.ap-southeast-2.amazonaws.com/assets/companies/WIPRO.png", name: "WIPRO" },
+        { image: "https://sns-who-are-we.s3.ap-southeast-2.amazonaws.com/assets/companies/ZOHO.png", name: "ZOHO" },
+      ];
+      const teams = [
+        { name: "Advisory and Governing Members (All Campuses)", members: advisoryMembers },
+        { name: "Leadership Team", members: [] }, // Empty array, since we use leadershipData
+        { name: "Design Thinking", members: designThinkingMembers },
+        { name: "External Partners", members: externalPartners },
+        { name: "Course Facilitators", members: courseFacilitatorsMembers },
+        { name: "Notable Alumni", members: notableAlumniMembers },
+      ];
+      const externalTabs = ["Partners/MoU", "Clients", "Recruiters"];
+      const leadershipTabs = [
+        "Technology",
+        "Arts & Science",
+        "B-SPINE",
+        "Pharmacy & Health Sciences",
+        "Allied health Sciences",
+        "Nursing",
+        "Physiotherapy",
+        "Education",
+        "Academy",
+      ];
+      let activeTeam = 1; // Start with Leadership Team selected
+      let activeTab = 0;
+      const teamTabs = document.getElementById("teamTabs");
+      const teamTitle = document.getElementById("teamTitle");
+      const leadershipTabsDiv = document.getElementById("leadershipTabs");
+      const membersGrid = document.getElementById("membersGrid");
+      function renderTeams() {
+        teamTabs.innerHTML = "";
+        teams.forEach((t, i) => {
+          const div = document.createElement("div");
+          div.style.cssText = `
+            display: flex;
+            flex-direction: row;
+            padding: 0 16px;
+            background-color: white;
+            border: 1px solid #fcd34d;
+            cursor: pointer;
+            transition: all 0.2s;
+            border-radius: ${activeTeam === i ? "12px" : "4px"};
+            background-color: ${activeTeam === i ? "#fcd34d" : "white"};
+            box-shadow: ${activeTeam === i ? "0 10px 15px rgba(0, 0, 0, 0.1)" : "none"};
+          `;
+          div.innerHTML = `<div style="color: black; font-size: 16px; padding: 8px;">${t.name}</div>`;
+          div.onmouseover = () => {
+            if (activeTeam !== i) {
+              div.style.backgroundColor = "#fcd34d";
+              div.style.boxShadow = "0 4px 6px rgba(0, 0, 0, 0.1)";
+            }
+          };
+          div.onmouseout = () => {
+            if (activeTeam !== i) {
+              div.style.backgroundColor = "white";
+              div.style.boxShadow = "none";
+            }
+          };
+          div.onclick = () => {
+            activeTeam = i;
+            activeTab = 0;
+            render();
+          };
+          teamTabs.appendChild(div);
+        });
+        teamTitle.textContent = teams[activeTeam].name;
+      }
+      function renderLeadershipTabs() {
+        if (activeTeam !== 1) {
+          leadershipTabsDiv.style.display = "none";
+          return;
+        }
+        leadershipTabsDiv.style.display = "flex";
+        leadershipTabsDiv.innerHTML = "";
+        leadershipTabs.forEach((tab, i) => {
+          const div = document.createElement("div");
+          div.style.cssText = `
+            display: flex;
+            flex-direction: row;
+            padding: 0 16px;
+            background-color: white;
+            border: 1px solid #fcd34d;
+            cursor: pointer;
+            transition: all 0.2s;
+            border-radius: ${activeTab === i ? "12px" : "4px"};
+            background-color: ${activeTab === i ? "#fcd34d" : "white"};
+            box-shadow: ${activeTab === i ? "0 10px 15px rgba(0, 0, 0, 0.1)" : "none"};
+          `;
+          div.innerHTML = `<div style="color: black; font-size: 12px; padding: 8px 0;">${tab}</div>`;
+          div.onmouseover = () => {
+            if (activeTab !== i) {
+              div.style.backgroundColor = "#fcd34d";
+              div.style.boxShadow = "0 4px 6px rgba(0, 0, 0, 0.1)";
+            }
+          };
+          div.onmouseout = () => {
+            if (activeTab !== i) {
+              div.style.backgroundColor = "white";
+              div.style.boxShadow = "none";
+            }
+          };
+          div.onclick = () => {
+            activeTab = i;
+            render();
+          };
+          leadershipTabsDiv.appendChild(div);
+        });
+      }
+      function renderMembers() {
+        membersGrid.innerHTML = "";
+
+        // Check if Arts & Science or B-SPINE tab is selected
+        if (activeTeam === 1 && (leadershipTabs[activeTab] === "Arts & Science" || leadershipTabs[activeTab] === "B-SPINE")) {
+          // Custom layout for Arts & Science and B-SPINE
+          const isArtsAndScience = leadershipTabs[activeTab] === "Arts & Science";
+          membersGrid.style.cssText = `
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 32px;
+            width: 100%;
+            max-width: 100%;
+            padding: 32px;
+            box-sizing: border-box;
+            margin: 0 auto;
+          `;
+
+          // Sample data for Arts & Science and B-SPINE
+          const members = isArtsAndScience ? [
+            { image: "https://sns-who-are-we.s3.ap-southeast-2.amazonaws.com/assets/person.png", name: "Arts & Science Director", designation: "Director" },
+            { image: "https://sns-who-are-we.s3.ap-southeast-2.amazonaws.com/assets/person2.png", name: "Arts & Science Dean", designation: "Dean" },
+            { image: "https://sns-who-are-we.s3.ap-southeast-2.amazonaws.com/assets/person.png", name: "Arts HOD", designation: "Head of Department" },
+            { image: "https://sns-who-are-we.s3.ap-southeast-2.amazonaws.com/assets/person2.png", name: "Science HOD", designation: "Head of Department" }
+          ] : [
+            { image: "https://sns-who-are-we.s3.ap-southeast-2.amazonaws.com/assets/person.png", name: "B-SPINE Director", designation: "Director" },
+            { image: "https://sns-who-are-we.s3.ap-southeast-2.amazonaws.com/assets/person2.png", name: "B-SPINE Program Head", designation: "Program Head" },
+            { image: "https://sns-who-are-we.s3.ap-southeast-2.amazonaws.com/assets/person.png", name: "B-SPINE Coordinator", designation: "Program Coordinator" },
+            { image: "https://sns-who-are-we.s3.ap-southeast-2.amazonaws.com/assets/person2.png", name: "Industry Relations Head", designation: "Head of Industry Relations" }
+          ];
+
+          members.forEach(member => {
+            membersGrid.innerHTML += `
+              <div style="position: relative; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15); width: 100%; height: 400px; transition: transform 0.2s ease, box-shadow 0.2s ease;"
+                   onmouseover="this.style.transform='translateY(-4px)'; this.style.boxShadow='0 8px 16px rgba(0, 0, 0, 0.2)'"
+                   onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 4px 8px rgba(0, 0, 0, 0.15)'">
+                <img src="${member.image}" alt="${member.name}" style="width: 100%; height: 100%; object-fit: cover;" />
+                <div style="position: absolute; bottom: 0; left: 0; right: 0; background: linear-gradient(to top, rgba(0,0,0,0.8), transparent); padding: 32px;">
+                  <h3 style="color: white; margin: 0 0 8px 0; font-size: 24px;">${member.name}</h3>
+                  <p style="color: rgba(255,255,255,0.9); margin: 0; font-size: 16px;">${member.designation}</p>
+                </div>
+              </div>
+            `;
+          });
+
+          return;
+        }
+
+        // Check if Pharmacy & Health Sciences tab is selected
+        if (activeTeam === 1 && leadershipTabs[activeTab] === "Pharmacy & Health Sciences") {
+          membersGrid.style.cssText = `
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 32px;
+            width: 100%;
+            max-width: 100%;
+            padding: 32px;
+            box-sizing: border-box;
+            margin: 0 auto;
+          `;
+
+          const members = [
+            { image: "https://sns-who-are-we.s3.ap-southeast-2.amazonaws.com/assets/person.png", name: "Pharmacy Director", designation: "Director" },
+            { image: "https://sns-who-are-we.s3.ap-southeast-2.amazonaws.com/assets/person2.png", name: "Pharmacy Dean", designation: "Dean" },
+            { image: "https://sns-who-are-we.s3.ap-southeast-2.amazonaws.com/assets/person.png", name: "Pharmaceutics HOD", designation: "Head of Department" },
+            { image: "https://sns-who-are-we.s3.ap-southeast-2.amazonaws.com/assets/person2.png", name: "Clinical Pharmacy HOD", designation: "Head of Department" }
+          ];
+
+          members.forEach(member => {
+            membersGrid.innerHTML += `
+              <div style="position: relative; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15); width: 100%; height: 400px; transition: transform 0.2s ease, box-shadow 0.2s ease;"
+                   onmouseover="this.style.transform='translateY(-4px)'; this.style.boxShadow='0 8px 16px rgba(0, 0, 0, 0.2)'"
+                   onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 4px 8px rgba(0, 0, 0, 0.15)'">
+                <img src="${member.image}" alt="${member.name}" style="width: 100%; height: 100%; object-fit: cover;" />
+                <div style="position: absolute; bottom: 0; left: 0; right: 0; background: linear-gradient(to top, rgba(0,0,0,0.8), transparent); padding: 32px;">
+                  <h3 style="color: white; margin: 0 0 8px 0; font-size: 24px;">${member.name}</h3>
+                  <p style="color: rgba(255,255,255,0.9); margin: 0; font-size: 16px;">${member.designation}</p>
+                </div>
+              </div>
+            `;
+          });
+          return;
+        }
+
+        // Check if Allied Health Sciences tab is selected
+        if (activeTeam === 1 && leadershipTabs[activeTab] === "Allied health Sciences") {
+          membersGrid.style.cssText = `
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 32px;
+            width: 100%;
+            max-width: 100%;
+            padding: 32px;
+            box-sizing: border-box;
+            margin: 0 auto;
+          `;
+
+          const members = [
+            { image: "https://sns-who-are-we.s3.ap-southeast-2.amazonaws.com/assets/person.png", name: "Allied Health Director", designation: "Director" },
+            { image: "https://sns-who-are-we.s3.ap-southeast-2.amazonaws.com/assets/person2.png", name: "Allied Health Dean", designation: "Dean" },
+            { image: "https://sns-who-are-we.s3.ap-southeast-2.amazonaws.com/assets/person.png", name: "Medical Lab Technology HOD", designation: "Head of Department" },
+            { image: "https://sns-who-are-we.s3.ap-southeast-2.amazonaws.com/assets/person2.png", name: "Operation Theater HOD", designation: "Head of Department" }
+          ];
+
+          members.forEach(member => {
+            membersGrid.innerHTML += `
+              <div style="position: relative; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15); width: 100%; height: 400px; transition: transform 0.2s ease, box-shadow 0.2s ease;"
+                   onmouseover="this.style.transform='translateY(-4px)'; this.style.boxShadow='0 8px 16px rgba(0, 0, 0, 0.2)'"
+                   onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 4px 8px rgba(0, 0, 0, 0.15)'">
+                <img src="${member.image}" alt="${member.name}" style="width: 100%; height: 100%; object-fit: cover;" />
+                <div style="position: absolute; bottom: 0; left: 0; right: 0; background: linear-gradient(to top, rgba(0,0,0,0.8), transparent); padding: 32px;">
+                  <h3 style="color: white; margin: 0 0 8px 0; font-size: 24px;">${member.name}</h3>
+                  <p style="color: rgba(255,255,255,0.9); margin: 0; font-size: 16px;">${member.designation}</p>
+                </div>
+              </div>
+            `;
+          });
+          return;
+        }
+
+        // Check if Nursing tab is selected
+        if (activeTeam === 1 && leadershipTabs[activeTab] === "Nursing") {
+          membersGrid.style.cssText = `
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 32px;
+            width: 100%;
+            max-width: 100%;
+            padding: 32px;
+            box-sizing: border-box;
+            margin: 0 auto;
+          `;
+
+          const members = [
+            { image: "https://sns-who-are-we.s3.ap-southeast-2.amazonaws.com/assets/person.png", name: "Nursing Director", designation: "Director" },
+            { image: "https://sns-who-are-we.s3.ap-southeast-2.amazonaws.com/assets/person2.png", name: "Nursing Dean", designation: "Dean" },
+            { image: "https://sns-who-are-we.s3.ap-southeast-2.amazonaws.com/assets/person.png", name: "BSc Nursing HOD", designation: "Head of Department" },
+            { image: "https://sns-who-are-we.s3.ap-southeast-2.amazonaws.com/assets/person2.png", name: "MSc Nursing HOD", designation: "Head of Department" }
+          ];
+
+          members.forEach(member => {
+            membersGrid.innerHTML += `
+              <div style="position: relative; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15); width: 100%; height: 400px; transition: transform 0.2s ease, box-shadow 0.2s ease;"
+                   onmouseover="this.style.transform='translateY(-4px)'; this.style.boxShadow='0 8px 16px rgba(0, 0, 0, 0.2)'"
+                   onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 4px 8px rgba(0, 0, 0, 0.15)'">
+                <img src="${member.image}" alt="${member.name}" style="width: 100%; height: 100%; object-fit: cover;" />
+                <div style="position: absolute; bottom: 0; left: 0; right: 0; background: linear-gradient(to top, rgba(0,0,0,0.8), transparent); padding: 32px;">
+                  <h3 style="color: white; margin: 0 0 8px 0; font-size: 24px;">${member.name}</h3>
+                  <p style="color: rgba(255,255,255,0.9); margin: 0; font-size: 16px;">${member.designation}</p>
+                </div>
+              </div>
+            `;
+          });
+          return;
+        }
+
+        // Check if Physiotherapy tab is selected
+        if (activeTeam === 1 && leadershipTabs[activeTab] === "Physiotherapy") {
+          membersGrid.style.cssText = `
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 32px;
+            width: 100%;
+            max-width: 100%;
+            padding: 32px;
+            box-sizing: border-box;
+            margin: 0 auto;
+          `;
+
+          const members = [
+            { image: "https://sns-who-are-we.s3.ap-southeast-2.amazonaws.com/assets/person.png", name: "Physiotherapy Director", designation: "Director" },
+            { image: "https://sns-who-are-we.s3.ap-southeast-2.amazonaws.com/assets/person2.png", name: "Physiotherapy Dean", designation: "Dean" },
+            { image: "https://sns-who-are-we.s3.ap-southeast-2.amazonaws.com/assets/person.png", name: "Clinical Physio HOD", designation: "Head of Department" },
+            { image: "https://sns-who-are-we.s3.ap-southeast-2.amazonaws.com/assets/person2.png", name: "Sports Physio HOD", designation: "Head of Department" }
+          ];
+
+          members.forEach(member => {
+            membersGrid.innerHTML += `
+              <div style="position: relative; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15); width: 100%; height: 400px; transition: transform 0.2s ease, box-shadow 0.2s ease;"
+                   onmouseover="this.style.transform='translateY(-4px)'; this.style.boxShadow='0 8px 16px rgba(0, 0, 0, 0.2)'"
+                   onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 4px 8px rgba(0, 0, 0, 0.15)'">
+                <img src="${member.image}" alt="${member.name}" style="width: 100%; height: 100%; object-fit: cover;" />
+                <div style="position: absolute; bottom: 0; left: 0; right: 0; background: linear-gradient(to top, rgba(0,0,0,0.8), transparent); padding: 32px;">
+                  <h3 style="color: white; margin: 0 0 8px 0; font-size: 24px;">${member.name}</h3>
+                  <p style="color: rgba(255,255,255,0.9); margin: 0; font-size: 16px;">${member.designation}</p>
+                </div>
+              </div>
+            `;
+          });
+          return;
+        }
+
+        // Check if Education tab is selected
+        if (activeTeam === 1 && leadershipTabs[activeTab] === "Education") {
+          membersGrid.style.cssText = `
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 32px;
+            width: 100%;
+            max-width: 100%;
+            padding: 32px;
+            box-sizing: border-box;
+            margin: 0 auto;
+          `;
+
+          const members = [
+            { image: "https://sns-who-are-we.s3.ap-southeast-2.amazonaws.com/assets/person.png", name: "Education Director", designation: "Director" },
+            { image: "https://sns-who-are-we.s3.ap-southeast-2.amazonaws.com/assets/person2.png", name: "Education Dean", designation: "Dean" },
+            { image: "https://sns-who-are-we.s3.ap-southeast-2.amazonaws.com/assets/person.png", name: "B.Ed HOD", designation: "Head of Department" },
+            { image: "https://sns-who-are-we.s3.ap-southeast-2.amazonaws.com/assets/person2.png", name: "M.Ed HOD", designation: "Head of Department" }
+          ];
+
+          members.forEach(member => {
+            membersGrid.innerHTML += `
+              <div style="position: relative; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15); width: 100%; height: 400px; transition: transform 0.2s ease, box-shadow 0.2s ease;"
+                   onmouseover="this.style.transform='translateY(-4px)'; this.style.boxShadow='0 8px 16px rgba(0, 0, 0, 0.2)'"
+                   onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 4px 8px rgba(0, 0, 0, 0.15)'">
+                <img src="${member.image}" alt="${member.name}" style="width: 100%; height: 100%; object-fit: cover;" />
+                <div style="position: absolute; bottom: 0; left: 0; right: 0; background: linear-gradient(to top, rgba(0,0,0,0.8), transparent); padding: 32px;">
+                  <h3 style="color: white; margin: 0 0 8px 0; font-size: 24px;">${member.name}</h3>
+                  <p style="color: rgba(255,255,255,0.9); margin: 0; font-size: 16px;">${member.designation}</p>
+                </div>
+              </div>
+            `;
+          });
+          return;
+        }
+
+        // Check if Academy tab is selected
+        if (activeTeam === 1 && leadershipTabs[activeTab] === "Academy") {
+          membersGrid.style.cssText = `
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 32px;
+            width: 100%;
+            max-width: 100%;
+            padding: 32px;
+            box-sizing: border-box;
+            margin: 0 auto;
+          `;
+
+          const members = [
+            { image: "https://sns-who-are-we.s3.ap-southeast-2.amazonaws.com/assets/person.png", name: "Academy Director", designation: "Director" },
+            { image: "https://sns-who-are-we.s3.ap-southeast-2.amazonaws.com/assets/person2.png", name: "Academy Principal", designation: "Principal" },
+            { image: "https://sns-who-are-we.s3.ap-southeast-2.amazonaws.com/assets/person.png", name: "Primary HOD", designation: "Head of Primary" },
+            { image: "https://sns-who-are-we.s3.ap-southeast-2.amazonaws.com/assets/person2.png", name: "Secondary HOD", designation: "Head of Secondary" }
+          ];
+
+          members.forEach(member => {
+            membersGrid.innerHTML += `
+              <div style="position: relative; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15); width: 100%; height: 400px; transition: transform 0.2s ease, box-shadow 0.2s ease;"
+                   onmouseover="this.style.transform='translateY(-4px)'; this.style.boxShadow='0 8px 16px rgba(0, 0, 0, 0.2)'"
+                   onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 4px 8px rgba(0, 0, 0, 0.15)'">
+                <img src="${member.image}" alt="${member.name}" style="width: 100%; height: 100%; object-fit: cover;" />
+                <div style="position: absolute; bottom: 0; left: 0; right: 0; background: linear-gradient(to top, rgba(0,0,0,0.8), transparent); padding: 32px;">
+                  <h3 style="color: white; margin: 0 0 8px 0; font-size: 24px;">${member.name}</h3>
+                  <p style="color: rgba(255,255,255,0.9); margin: 0; font-size: 16px;">${member.designation}</p>
+                </div>
+              </div>
+            `;
+          });
+          return;
+        }
+
+        if (activeTeam === 3) {
+          // External Partners - 5 cards per row
+          membersGrid.style.cssText = `
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 24px;
+      width: 100%;
+      max-width: 100%;
+      padding: 32px;
+      box-sizing: border-box;
+      margin: 0 auto;
+    `;
+          const data =
+            activeTab === 0
+              ? externalPartners
+              : activeTab === 1
+                ? externalPartnersClients
+                : externalPartnersRecruiters;
+          data.forEach((m) => {
+            membersGrid.innerHTML += `
+        <div style="border-radius: 12px; border: 1px solid #e5e7eb; background-color: white; color: black; box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1); width: 100%; height: 220px; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 16px;">
+          <div style="flex: 1; display: flex; align-items: center; justify-content: center;">
+            <img style="width: 100%; object-fit: contain;" src="${m.image}" alt="${m.name}" />
+          </div>
+          <div style="padding: 8px 8px 16px; text-align: center; font-weight: 500;">${m.name}</div>
+        </div>
+      `;
+          });
+        } else if (activeTeam === 1) {
+          // Leadership Team - New Design
+          membersGrid.style.cssText = `
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+      width: 100%;
+      max-width: 100%;
+      padding: 32px;
+      box-sizing: border-box;
+      margin: 0 auto;
+    `;
+
+          // Main Leadership (5-column grid)
+          membersGrid.innerHTML += `
+      <div style="
+        display: grid;
+        grid-template-columns: repeat(auto-fit, 319px);
+        justify-content: center;
+        gap: 24px;
+        margin: 0 auto 0 auto;
+        width: 100%;
+        max-width: 1800px;
+        padding: 0 ;
+        box-sizing: border-box;
+        overflow: hidden;
+        border-radius: 12px;
+        @media (max-width: 100%) {
+          grid-template-columns: repeat(4, 250px);
+        }
+        @media (max-width: 1400px) {
+          grid-template-columns: repeat(3, 250px);
+        }
+        @media (max-width: 1100px) {
+          grid-template-columns: repeat(2, 250px);
+        }
+        @media (max-width: 750px) {
+          grid-template-columns: repeat(1, 250px);
+        }
+      ">
+        ${leadershipData.mainLeadership.map(m => `
+          <div style="position: relative; width: 100%; max-width: 319px; height: 363px; margin: 0 auto;">
+            <img src="${m.image}" alt="${m.name}" style="width: 100%; height: 100%; object-fit: cover; border-radius:12px;" />
+            <div style="
+              position: absolute;
+              bottom: 0;
+              left: 0;
+              right: 0;
+              height: 100%;
+              background: linear-gradient(to bottom, transparent 50%, rgba(0,0,0,0.8) 100%);
+              text-align: left;
+              display: flex;
+              flex-direction: column;
+              justify-content: flex-end;
+              padding-bottom: 24px;
+              border-radius: 12px;
+            ">
+              <div style="font-size: 20px; font-weight: bold; color: white; margin-bottom: 8px; font-family: Roboto; text-shadow: 0 1px 2px rgba(0,0,0,0.6); margin-left:24px;">${m.name}</div>
+              <div style="font-size: 16px; color: white; font-family: Roboto; text-shadow: 0 1px 2px rgba(0,0,0,0.6); text-allign: left; margin-left:24px;">${m.designation}</div>
+            </div>
+          </div>
+        `).join('')}
+      </div>
+    `;
+
+          // Streams for the current year
+          const romanNumerals = ["I", "II", "III", "IV"];
+          const yearStreams = leadershipData.yearStreams[leadershipData.currentPage] || [];
+          yearStreams.forEach(stream => {
+            const yearPrefix = `${romanNumerals[leadershipData.currentPage - 1]} Year`;
+            const streamTitle = `${yearPrefix} - ${stream.title}`;
+            membersGrid.innerHTML += `
+        <div style="background: #FFCC00; border-radius:5px; padding: 12px 24px; margin: 32px 0 16px 0; font-weight: 600; font-size: 18px; width: 100%; box-sizing: border-box;">
+          ${streamTitle}
+        </div>
+        <div style="
+          width: 100%;
+          max-width: 1800px;
+          margin: 0 auto;
+          box-sizing: border-box;
+          padding: 0 24px;
+          overflow: hidden;
+        ">
+          <div style="display: flex; align-items: flex-start; width: 100%;">
+            <!-- Left Section: Cluster Head -->
+            <div style="flex-shrink: 0; width: 319px;">
+              <div style="margin-bottom: 24px; font-size: 16px; color: #000;">Cluster Head</div>
+              <div style="position: relative; width: 319px; height: 363px;">
+                <img src="${stream.clusterHead.image}" alt="${stream.clusterHead.name}" style="width: 100%; height: 100%; object-fit: cover; border-radius: 12px;" />
+                <div style="
+                  position: absolute;
+                  bottom: 0;
+                  left: 0;
+                  right: 0;
+                  height: 100%;
+                  background: linear-gradient(to bottom, transparent 50%, rgba(0,0,0,0.8) 100%);
+                  display: flex;
+                  flex-direction: column;
+                  justify-content: flex-end;
+                  padding: 24px;
+                  text-align: left;
+                  border-radius: 12px;
+                ">
+                  <div style="color: white; font-size: 20px; font-weight: bold; margin-bottom: 4px;">${stream.clusterHead.name}</div>
+                  <div style="color: white; font-size: 16px;">${stream.clusterHead.designation}</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Gradient Separator -->
+            <div style="
+              width: 1px;
+              min-height: 450px;
+              margin: 0 48px;
+              padding-top: 20%;
+              background: linear-gradient(10deg, transparent, #000000, transparent);
+              opacity: 0.2;
+            "></div>
+
+            <!-- Right Section: Proposed HoD -->
+            <div style="flex-grow: 1;">
+              <div style="margin-bottom: 24px; font-size: 16px; color: #000;">Proposed HoD / HoD i/c</div>
+              <div style="
+            display: grid;
+            grid-template-columns: repeat(3, 319px);
+            gap: 24px;
+            width: auto;
+            margin-bottom: 48px;
+          ">
+            ${stream.hods.map(hod => `
+              <div style="position: relative; width: 319px; height: 363px;">
+                <img src="${hod.image}" alt="${hod.name}" style="width: 100%; height: 100%; object-fit: cover; border-radius: 12px;" />
+                <div style="
+                  position: absolute;
+                  bottom: 0;
+                  left: 0;
+                  right: 0;
+                  height: 100%;
+                  background: linear-gradient(to bottom, transparent 50%, rgba(0,0,0,0.8) 100%);
+                  display: flex;
+                  flex-direction: column;
+                  justify-content: flex-end;
+                  padding: 24px;
+                  text-align: left;
+                  border-radius: 12px;
+                ">
+                  <div style="color: white; font-size: 20px; font-weight: bold; margin-bottom: 4px;">${hod.name}</div>
+                  <div style="color: white; font-size: 16px;">${hod.designation}</div>
+                </div>
+              </div>
+            `).join('')}
+          </div>
+        </div>
+      `;
+          });
+
+          // Pagination
+          membersGrid.innerHTML += `
+      <div style="display: flex; justify-content: center; gap: 8px; margin-top: 24px; width: 100%;">
+        ${[1, 2, 3, 4].map(num => `
+          <button onclick="changePage(${num})" 
+                  style="background: ${leadershipData.currentPage === num ? '#FFCC00' : '#f0f0f0'}; 
+                         border: none; 
+                         border-radius: 4px; 
+                         padding: 8px 16px; 
+                         cursor: pointer;
+                         transition: all 0.3s ease;">${num}</button>
+        `).join('')}
+      </div>
+    `;
+        } else {
+          // Reset grid layout for other teams
+          membersGrid.style.cssText = `
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 32px;
+      width: 100%;
+      max-width: 100%;
+      padding: 32px;
+      box-sizing: border-box;
+      margin: 0 auto;
+    `;
+          teams[activeTeam].members.forEach((m) => {
+            membersGrid.innerHTML += `
+        <div style="position: relative; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15); width: 100%; height: 350px; cursor: pointer; transition: transform 0.2s ease, box-shadow 0.2s ease;"
+             onmouseover="this.style.transform='translateY(-4px)'; this.style.boxShadow='0 8px 16px rgba(0, 0, 0, 0.2)'"
+             onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 4px 8px rgba(0, 0, 0, 0.15)'">
+          <!-- Background Image -->
+          <div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background-image: url('${m.image}'); background-size: cover; background-position: center; background-repeat: no-repeat;"></div>
+          <!-- Overlay Gradient -->
+          <div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: linear-gradient(to bottom, rgba(0,0,0,0) 0%, rgba(0,0,0,0.1) 50%, rgba(0,0,0,0.7) 100%);"></div>
+          <!-- Content Overlay -->
+          <div style="position: absolute; bottom: 0; left: 0; right: 0; padding: 24px; color: white; z-index: 2;">
+            <div style="font-weight: 600; font-size: 18px; line-height: 1.2; margin-bottom: 4px; text-shadow: 0 1px 3px rgba(0,0,0,0.5);">${m.name}</div>
+            <div style="font-size: 14px; color: rgba(255,255,255,0.9); font-weight: 400; text-shadow: 0 1px 2px rgba(0,0,0,0.5);">${m.designation}</div>
+          </div>
+        </div>
+      `;
+          });
+        }
+      }
+      function changePage(pageNum) {
+        leadershipData.currentPage = pageNum;
+        renderMembers();
+      }
+
+      function render() {
+        renderTeams();
+        renderLeadershipTabs();
+        renderMembers();
+      }
+      render();
+      lucide.createIcons();
+    </script>
+  </body>
+
+  </html>
